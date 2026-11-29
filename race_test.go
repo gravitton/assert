@@ -1,5 +1,5 @@
 //go:build race
 
-package assert
+package assert_test
 
 const race = true
