@@ -15,7 +15,7 @@
 [![Go Version][ico-go-version]][link-go]
 [![Software License][ico-license]][link-licence]
 
-Lightweight test assertions
+Generic, strict test assertions with readable failures
 
 <hr>
 
